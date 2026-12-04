@@ -22,17 +22,48 @@
       padding: 0 24px;
     }
 
-    /* Main Hero Frame (Matching Screenshot) */
+    /* Main Hero Frame (Cinematic Video Hero) */
     .hero-card-frame {
-      background: #ffffff;
+      background: #0d1f16;
       border-radius: var(--radius-xl);
-      box-shadow: var(--shadow-floating);
-      border: 1px solid var(--border-color);
+      box-shadow: 0 24px 60px rgba(10, 25, 18, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       overflow: hidden;
       position: relative;
       min-height: 740px;
       display: flex;
       flex-direction: column;
+    }
+
+    /* Full-Bleed Cinematic Video Background */
+    .hero-video-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .hero-video-bg video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.02);
+    }
+
+    .hero-video-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        105deg,
+        rgba(10, 24, 17, 0.88) 0%,
+        rgba(15, 34, 24, 0.72) 45%,
+        rgba(10, 24, 17, 0.35) 100%
+      );
+      pointer-events: none;
     }
 
     /* Top Floating Navigation */
@@ -55,21 +86,27 @@
     .brand-leaf-icon {
       width: 36px;
       height: 36px;
-      background: #eaf5ee;
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
       border-radius: var(--radius-full);
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 18px;
-      color: #2d6a4f;
+      color: #6ee7b7;
     }
 
     .brand-text {
       font-family: var(--font-display);
       font-size: 22px;
       font-weight: 800;
-      color: var(--text-main);
+      color: #ffffff;
       letter-spacing: -0.5px;
+    }
+
+    .brand-text span {
+      color: #6ee7b7;
     }
 
     .hero-nav-menu {
@@ -80,7 +117,7 @@
     }
 
     .hero-nav-menu a {
-      color: var(--text-muted);
+      color: rgba(255, 255, 255, 0.78);
       font-size: 14.5px;
       font-weight: 600;
       transition: color var(--transition-fast);
@@ -88,7 +125,7 @@
     }
 
     .hero-nav-menu a.active {
-      color: var(--text-main);
+      color: #ffffff;
     }
 
     .hero-nav-menu a.active::after {
@@ -98,17 +135,17 @@
       left: 0;
       right: 0;
       height: 2px;
-      background-color: var(--text-main);
+      background-color: #6ee7b7;
       border-radius: 2px;
     }
 
     .hero-nav-menu a:hover {
-      color: var(--primary);
+      color: #6ee7b7;
     }
 
     .btn-get-app {
-      background-color: #1f3d2d;
-      color: #ffffff;
+      background-color: #52b788;
+      color: #0d1f16;
       padding: 10px 22px;
       border-radius: var(--radius-pill);
       font-size: 14px;
@@ -116,19 +153,19 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      box-shadow: 0 4px 14px rgba(31, 61, 45, 0.25);
+      box-shadow: 0 4px 16px rgba(82, 183, 136, 0.35);
     }
 
     .btn-get-app:hover {
-      background-color: #12281d;
-      color: #ffffff;
+      background-color: #74c69d;
+      color: #0d1f16;
       transform: translateY(-1px);
     }
 
     .app-check-disc {
       width: 18px;
       height: 18px;
-      background: rgba(255, 255, 255, 0.2);
+      background: rgba(13, 31, 22, 0.16);
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -136,20 +173,21 @@
       font-size: 11px;
     }
 
-    /* Hero Main Content & Landscape */
+    /* Hero Main Content */
     .hero-main-layout {
       flex: 1;
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
       padding: 40px 48px 0;
       position: relative;
+      z-index: 10;
       min-height: 600px;
     }
 
     .hero-left-content {
       position: relative;
       z-index: 10;
-      max-width: 540px;
+      max-width: 560px;
       padding-top: 20px;
     }
 
@@ -159,18 +197,19 @@
       font-weight: 800;
       line-height: 1.08;
       letter-spacing: -1.5px;
-      color: #192a20;
+      color: #ffffff;
       margin-bottom: 20px;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
     }
 
     .hero-big-title span {
-      color: #52b788;
+      color: #6ee7b7;
       display: block;
     }
 
     .hero-desc {
-      font-size: 16px;
-      color: #5e7264;
+      font-size: 16.5px;
+      color: rgba(255, 255, 255, 0.85);
       line-height: 1.6;
       margin-bottom: 32px;
       max-width: 440px;
@@ -184,8 +223,8 @@
     }
 
     .btn-start-journey {
-      background-color: #1f3d2d;
-      color: #ffffff;
+      background-color: #52b788;
+      color: #0d1f16;
       padding: 13px 26px;
       border-radius: var(--radius-pill);
       font-size: 14.5px;
@@ -193,19 +232,20 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      box-shadow: 0 4px 14px rgba(31, 61, 45, 0.25);
+      box-shadow: 0 4px 16px rgba(82, 183, 136, 0.35);
     }
 
     .btn-start-journey:hover {
-      background-color: #12281d;
-      color: #ffffff;
+      background-color: #74c69d;
+      color: #0d1f16;
       transform: translateY(-1px);
     }
 
     .btn-watch-video {
-      background-color: #ffffff;
-      color: #192a20;
-      border: 1px solid var(--border-color);
+      background-color: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(10px);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
       padding: 13px 22px;
       border-radius: var(--radius-pill);
       font-size: 14.5px;
@@ -216,25 +256,7 @@
     }
 
     .btn-watch-video:hover {
-      background-color: #f7f9f4;
-    }
-
-    /* Right Landscape Background Vector (Serene Mountain & Lake) */
-    .hero-landscape-bg {
-      position: absolute;
-      top: 0;
-      right: 0;
-      bottom: 0;
-      width: 60%;
-      background: linear-gradient(180deg, #f7f9f4 0%, #edf2e9 100%);
-      overflow: hidden;
-      pointer-events: none;
-    }
-
-    .landscape-svg {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+      background-color: rgba(255, 255, 255, 0.24);
     }
 
     /* Floating Metrics Widget (Positioned seamlessly in hero) */
@@ -251,11 +273,12 @@
     }
 
     .hero-achievement-badge {
-      background: #ffffff;
-      border: 1px solid var(--border-color);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
       border-radius: var(--radius-pill);
       padding: 10px 18px 10px 12px;
-      box-shadow: var(--shadow-floating);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
       display: inline-flex;
       align-items: center;
       gap: 12px;
@@ -263,14 +286,15 @@
 
     /* Floating Impact Curve Widget */
     .impact-curve-box {
-      background: #ffffff;
-      border: 1px solid var(--border-color);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
       border-radius: var(--radius-lg);
       padding: 16px 20px;
-      box-shadow: var(--shadow-floating);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
       max-width: 260px;
       position: relative;
-      margin-bottom: 20px;
+      margin-bottom: 28px;
     }
 
     .impact-header-row {
@@ -471,10 +495,18 @@
   <div class="landing-wrapper">
     <!-- Hero Card Frame -->
     <div class="hero-card-frame">
+      <!-- Cinematic Video Background -->
+      <div class="hero-video-bg">
+        <video autoplay muted loop playsinline>
+          <source src="assets/hero-bg.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-video-overlay"></div>
+
       <!-- Top Navigation -->
       <nav class="hero-nav">
         <a href="index.html" class="hero-brand">
-          <div class="brand-leaf-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2d6a4f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+          <div class="brand-leaf-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
           <div class="brand-text">Carbon<span>Lens</span></div>
         </a>
 
@@ -486,10 +518,10 @@
         </ul>
 
         <div style="display: flex; align-items: center; gap: 12px;">
-          <a href="login.html" class="btn btn-secondary btn-sm">Sign In</a>
+          <a href="login.html" class="btn btn-secondary btn-sm" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); backdrop-filter: blur(8px);">Sign In</a>
           <a href="dashboard.html" class="btn-get-app">
             <span>Get the App</span>
-            <span class="app-check-disc">âœ“</span>
+            <span class="app-check-disc">✓</span>
           </a>
         </div>
       </nav>
@@ -573,50 +605,6 @@
               </div>
             </div>
           </div>
-        </div>
-
-        <!-- Right Serene Landscape Illustration (Nature & Mountains) -->
-        <div class="hero-landscape-bg">
-          <svg class="landscape-svg" viewBox="0 0 700 700" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- Sun -->
-            <circle cx="580" cy="160" r="60" fill="#fef3c7" opacity="0.8" />
-            <circle cx="580" cy="160" r="85" fill="#fef3c7" opacity="0.3" />
-            
-            <!-- Birds in Sky -->
-            <path d="M 460 140 Q 470 130, 480 140 Q 490 130, 500 140" stroke="#4a6052" stroke-width="2.5" fill="none" stroke-linecap="round" />
-            <path d="M 510 180 Q 518 172, 526 180 Q 534 172, 542 180" stroke="#4a6052" stroke-width="2" fill="none" stroke-linecap="round" />
-            <path d="M 530 200 Q 536 194, 542 200 Q 548 194, 554 200" stroke="#4a6052" stroke-width="1.8" fill="none" stroke-linecap="round" />
-
-            <!-- Distant Misty Mountains -->
-            <path d="M 220 500 L 440 220 L 660 500 Z" fill="#ccd9c8" opacity="0.6" />
-            <path d="M 380 500 L 560 260 L 740 500 Z" fill="#b8ccb3" opacity="0.7" />
-            
-            <!-- Midground Mountains -->
-            <path d="M 180 600 L 380 290 L 580 600 Z" fill="#9db898" />
-            <path d="M 320 600 L 520 340 L 720 600 Z" fill="#88a883" />
-
-            <!-- Soft Lake / Water Horizon -->
-            <path d="M 0 540 Q 350 510, 700 530 L 700 700 L 0 700 Z" fill="#a4c6b8" opacity="0.45" />
-
-            <!-- Foreground Green Hills & Fir Trees -->
-            <path d="M 280 700 Q 480 480, 700 520 L 700 700 Z" fill="#386b52" />
-            
-            <!-- Fir Trees (Stylized) -->
-            <!-- Tree 1 -->
-            <polygon points="620,440 605,470 635,470" fill="#1b4332" />
-            <polygon points="620,460 600,495 640,495" fill="#1b4332" />
-            <polygon points="620,485 595,530 645,530" fill="#1b4332" />
-
-            <!-- Tree 2 -->
-            <polygon points="660,420 645,450 675,450" fill="#17382a" />
-            <polygon points="660,440 640,475 680,475" fill="#17382a" />
-            <polygon points="660,465 635,510 685,510" fill="#17382a" />
-
-            <!-- Tree 3 (Front Large) -->
-            <polygon points="650,480 630,520 670,520" fill="#122a1f" />
-            <polygon points="650,510 620,560 680,560" fill="#122a1f" />
-            <polygon points="650,545 610,610 690,610" fill="#122a1f" />
-          </svg>
         </div>
       </div>
 
