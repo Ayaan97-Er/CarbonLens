@@ -3,44 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CarbonLens â€” Small actions, big impact.</title>
+  <title>CarbonLens — Track Carbon, Save Tomorrow.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/global.css?v=2.1">
+  <link rel="stylesheet" href="css/global.css?v=2.2">
   <link rel="stylesheet" href="css/responsive.css">
   <style>
-    /* Nature-Inspired Landing Page Aesthetics */
     .landing-body {
-      background-color: #f7f9f4;
+      background-color: #eef1ea;
       overflow-x: hidden;
+      color: #19241d;
     }
 
     .landing-wrapper {
-      max-width: 1280px;
-      margin: 20px auto 40px;
+      max-width: 1300px;
+      margin: 20px auto 48px;
       padding: 0 24px;
     }
 
-    /* Main Hero Frame (Cinematic Video Hero) */
+    /* Main Hero Card Frame (Matching Reference Design) */
     .hero-card-frame {
-      background: #0d1f16;
-      border-radius: var(--radius-xl);
-      box-shadow: 0 24px 60px rgba(10, 25, 18, 0.22);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: #f7f8f4;
+      border-radius: 28px;
+      box-shadow: 0 24px 60px rgba(20, 35, 25, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.8);
       overflow: hidden;
       position: relative;
-      min-height: 740px;
+      min-height: 700px;
       display: flex;
       flex-direction: column;
     }
 
-    /* Full-Bleed Cinematic Video Background */
+    /* Right-Aligned Cinematic Video with Soft Misty Left Fade */
     .hero-video-bg {
       position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 62%;
       z-index: 1;
       overflow: hidden;
       pointer-events: none;
@@ -50,7 +51,6 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transform: scale(1.02);
     }
 
     .hero-video-overlay {
@@ -58,17 +58,19 @@
       inset: 0;
       z-index: 2;
       background: linear-gradient(
-        105deg,
-        rgba(10, 24, 17, 0.88) 0%,
-        rgba(15, 34, 24, 0.72) 45%,
-        rgba(10, 24, 17, 0.35) 100%
+        90deg,
+        #f7f8f4 0%,
+        #f7f8f4 36%,
+        rgba(247, 248, 244, 0.85) 48%,
+        rgba(247, 248, 244, 0.25) 66%,
+        rgba(18, 32, 22, 0.18) 100%
       );
       pointer-events: none;
     }
 
-    /* Top Floating Navigation */
+    /* Top Navigation */
     .hero-nav {
-      padding: 24px 36px;
+      padding: 24px 40px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -86,66 +88,53 @@
     .brand-leaf-icon {
       width: 36px;
       height: 36px;
-      background: rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: #1f3d2d;
       border-radius: var(--radius-full);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 18px;
-      color: #6ee7b7;
+      color: #d9f94b;
     }
 
     .brand-text {
       font-family: var(--font-display);
-      font-size: 22px;
+      font-size: 21px;
       font-weight: 800;
-      color: #ffffff;
+      color: #19241d;
       letter-spacing: -0.5px;
     }
 
     .brand-text span {
-      color: #6ee7b7;
+      color: #2d6a4f;
     }
 
     .hero-nav-menu {
       display: flex;
       align-items: center;
-      gap: 32px;
+      gap: 30px;
       list-style: none;
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(10px);
+      padding: 10px 24px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(25, 36, 29, 0.06);
     }
 
     .hero-nav-menu a {
-      color: rgba(255, 255, 255, 0.78);
-      font-size: 14.5px;
+      color: #4a5950;
+      font-size: 14px;
       font-weight: 600;
-      transition: color var(--transition-fast);
-      position: relative;
+      transition: color 0.2s ease;
     }
 
-    .hero-nav-menu a.active {
-      color: #ffffff;
-    }
-
-    .hero-nav-menu a.active::after {
-      content: '';
-      position: absolute;
-      bottom: -6px;
-      left: 0;
-      right: 0;
-      height: 2px;
-      background-color: #6ee7b7;
-      border-radius: 2px;
-    }
-
+    .hero-nav-menu a.active,
     .hero-nav-menu a:hover {
-      color: #6ee7b7;
+      color: #19241d;
     }
 
-    .btn-get-app {
-      background-color: #52b788;
-      color: #0d1f16;
+    .btn-get-involved {
+      background-color: #d9f94b;
+      color: #19241d;
       padding: 10px 22px;
       border-radius: var(--radius-pill);
       font-size: 14px;
@@ -153,214 +142,263 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      box-shadow: 0 4px 16px rgba(82, 183, 136, 0.35);
+      box-shadow: 0 6px 18px rgba(217, 249, 75, 0.35);
+      transition: transform 0.2s ease, background-color 0.2s ease;
     }
 
-    .btn-get-app:hover {
-      background-color: #74c69d;
-      color: #0d1f16;
+    .btn-get-involved:hover {
+      background-color: #ccf035;
       transform: translateY(-1px);
-    }
-
-    .app-check-disc {
-      width: 18px;
-      height: 18px;
-      background: rgba(13, 31, 22, 0.16);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
     }
 
     /* Hero Main Content */
     .hero-main-layout {
       flex: 1;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      padding: 40px 48px 0;
+      grid-template-columns: 1.08fr 0.92fr;
+      padding: 20px 40px 36px;
       position: relative;
       z-index: 10;
-      min-height: 600px;
+      align-items: center;
+      gap: 24px;
     }
 
     .hero-left-content {
-      position: relative;
-      z-index: 10;
-      max-width: 560px;
-      padding-top: 20px;
+      max-width: 540px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid rgba(25, 36, 29, 0.08);
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #2d6a4f;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
     }
 
     .hero-big-title {
       font-family: var(--font-display);
-      font-size: 3.75rem;
+      font-size: 3.85rem;
       font-weight: 800;
-      line-height: 1.08;
-      letter-spacing: -1.5px;
-      color: #ffffff;
-      margin-bottom: 20px;
-      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+      line-height: 1.06;
+      letter-spacing: -1.8px;
+      color: #19241d;
+      margin-bottom: 18px;
     }
 
     .hero-big-title span {
-      color: #6ee7b7;
-      display: block;
+      color: #3a6b4c;
     }
 
     .hero-desc {
-      font-size: 16.5px;
-      color: rgba(255, 255, 255, 0.85);
+      font-size: 16px;
+      color: #55635a;
       line-height: 1.6;
-      margin-bottom: 32px;
+      margin-bottom: 26px;
       max-width: 440px;
     }
 
-    .hero-action-row {
+    /* Email / Join Us Pill Bar */
+    .hero-join-form {
       display: flex;
       align-items: center;
-      gap: 16px;
-      margin-bottom: 48px;
+      background: #ffffff;
+      border: 1px solid rgba(25, 36, 29, 0.1);
+      border-radius: var(--radius-pill);
+      padding: 5px 5px 5px 18px;
+      max-width: 400px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      margin-bottom: 22px;
     }
 
-    .btn-start-journey {
-      background-color: #52b788;
-      color: #0d1f16;
-      padding: 13px 26px;
+    .hero-join-form input {
+      border: none;
+      outline: none;
+      flex: 1;
+      font-size: 14px;
+      color: #19241d;
+      background: transparent;
+    }
+
+    .btn-join-us {
+      background-color: #4f773d;
+      color: #ffffff;
+      border: none;
+      padding: 10px 20px;
       border-radius: var(--radius-pill);
-      font-size: 14.5px;
+      font-size: 13.5px;
       font-weight: 700;
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      box-shadow: 0 4px 16px rgba(82, 183, 136, 0.35);
+      gap: 6px;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
     }
 
-    .btn-start-journey:hover {
-      background-color: #74c69d;
-      color: #0d1f16;
+    .btn-join-us:hover {
+      background-color: #3b5c2d;
       transform: translateY(-1px);
     }
 
-    .btn-watch-video {
-      background-color: rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(10px);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 13px 22px;
-      border-radius: var(--radius-pill);
-      font-size: 14.5px;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .btn-watch-video:hover {
-      background-color: rgba(255, 255, 255, 0.24);
-    }
-
-    /* Floating Metrics Widget (Positioned seamlessly in hero) */
-    .hero-floating-metrics {
-      position: relative;
-      z-index: 15;
-      margin: 20px 0 36px;
-      max-width: 580px;
-    }
-
-    /* Left Floating Achievement Pill (Absolute or Relative in Flow) */
-    .hero-achievement-badge-container {
-      margin-bottom: 24px;
-    }
-
-    .hero-achievement-badge {
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.6);
-      border-radius: var(--radius-pill);
-      padding: 10px 18px 10px 12px;
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
-      display: inline-flex;
+    /* Social Proof Avatars */
+    .hero-social-proof {
+      display: flex;
       align-items: center;
       gap: 12px;
+      margin-bottom: 36px;
     }
 
-    /* Floating Impact Curve Widget */
-    .impact-curve-box {
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.6);
-      border-radius: var(--radius-lg);
-      padding: 16px 20px;
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
-      max-width: 260px;
-      position: relative;
-      margin-bottom: 28px;
-    }
-
-    .impact-header-row {
+    .avatar-stack {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      margin-bottom: 8px;
     }
 
-    .impact-title {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-main);
-    }
-
-    .impact-period {
-      font-size: 10.5px;
-      color: var(--text-muted);
-    }
-
-    /* As Featured In Press Section */
-    .press-section {
-      padding: 36px 48px;
-      border-top: 1px solid var(--border-subtle);
-      background-color: #ffffff;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .press-label {
-      font-size: 12px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-light);
-    }
-
-    .press-logos-row {
+    .avatar-stack span {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 2px solid #f7f8f4;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 48px;
-      flex-wrap: wrap;
+      font-size: 11px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-left: -8px;
     }
 
-    .press-logo {
+    .avatar-stack span:first-child { margin-left: 0; background: #2d6a4f; }
+    .avatar-stack span:nth-child(2) { background: #52b788; }
+    .avatar-stack span:nth-child(3) { background: #4f773d; }
+
+    /* Bottom 4-Column Stat Cards */
+    .hero-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      max-width: 540px;
+    }
+
+    .hero-stat-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(25, 36, 29, 0.06);
+      border-radius: 16px;
+      padding: 14px 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+    }
+
+    .hero-stat-num {
       font-family: var(--font-display);
-      font-size: 20px;
+      font-size: 1.35rem;
       font-weight: 800;
-      color: #9cb0a2;
-      letter-spacing: -0.5px;
+      color: #19241d;
+      line-height: 1.2;
+    }
+
+    .hero-stat-label {
+      font-size: 11px;
+      color: #64746a;
+      margin-top: 2px;
+    }
+
+    /* Right Column Floating Cards Over Video */
+    .hero-right-overlay {
+      position: relative;
+      height: 100%;
+      min-height: 460px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 18px;
+      padding-right: 12px;
+    }
+
+    .video-story-pill {
+      position: absolute;
+      left: 10%;
+      top: 50%;
+      transform: translateY(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+    }
+
+    .video-play-circle {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      color: #19241d;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s ease;
+    }
+
+    .video-story-pill:hover .video-play-circle {
+      transform: scale(1.08);
+    }
+
+    .floating-feature-card {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 260px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.14);
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.25s ease;
+    }
+
+    .floating-feature-card:hover {
+      transform: translateX(-4px);
+    }
+
+    .floating-feature-thumb {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #eaf5ee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
     }
 
     /* Feature Pillars Section */
     .section-container {
-      max-width: 1280px;
-      margin: 60px auto 0;
+      max-width: 1300px;
+      margin: 64px auto 0;
       padding: 0 24px;
     }
 
     .section-header {
       text-align: center;
       max-width: 600px;
-      margin: 0 auto 48px;
+      margin: 0 auto 44px;
     }
 
     .section-badge {
@@ -379,114 +417,18 @@
     .feature-pillars-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 28px;
+      gap: 24px;
     }
 
-    .pillar-card {
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-xl);
-      padding: 36px 32px;
-      box-shadow: var(--shadow-card);
-      transition: transform var(--transition-normal), box-shadow var(--transition-normal);
-      display: flex;
-      flex-direction: column;
-    }
-
-    .pillar-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-floating);
-      border-color: var(--primary-leaf);
-    }
-
-    .pillar-icon-box {
-      width: 52px;
-      height: 52px;
-      border-radius: var(--radius-full);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 24px;
-      margin-bottom: 24px;
-    }
-
-    .pillar-title {
-      font-family: var(--font-display);
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 10px;
-    }
-
-    .pillar-desc {
-      font-size: 14px;
-      color: var(--text-muted);
-      line-height: 1.6;
-      flex: 1;
-      margin-bottom: 20px;
-    }
-
-    /* Footer */
-    .landing-footer {
-      background-color: #172d21;
-      color: #d1e7dd;
-      border-radius: var(--radius-xl);
-      padding: 60px 48px 30px;
-      margin-top: 80px;
-    }
-
-    .footer-content-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
-      gap: 48px;
-      margin-bottom: 40px;
-    }
-
-    .footer-col h4 {
-      color: #ffffff;
-      font-family: var(--font-display);
-      font-size: 14px;
-      margin-bottom: 18px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
-    .footer-col ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .footer-col a {
-      color: #9cb8a6;
-      font-size: 14px;
-    }
-
-    .footer-col a:hover {
-      color: #74c69d;
-    }
-
-    @media (max-width: 990px) {
-      .hero-main-layout {
-        grid-template-columns: 1fr;
-        padding: 30px 24px 0;
-      }
-      .hero-landscape-bg {
-        display: none;
-      }
-      .hero-big-title {
-        font-size: 2.75rem;
-      }
-      .feature-pillars-grid {
-        grid-template-columns: 1fr;
-      }
-      .footer-content-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-      .hero-nav-menu {
-        display: none;
-      }
+    @media (max-width: 960px) {
+      .hero-main-layout { grid-template-columns: 1fr; }
+      .hero-video-bg { width: 100%; opacity: 0.35; }
+      .hero-video-overlay { background: rgba(247, 248, 244, 0.78); }
+      .hero-right-overlay { align-items: flex-start; min-height: auto; padding-top: 12px; }
+      .video-story-pill { position: static; transform: none; color: #19241d; text-shadow: none; }
+      .hero-stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .feature-pillars-grid { grid-template-columns: 1fr; }
+      .hero-nav-menu { display: none; }
     }
   </style>
 </head>
@@ -504,203 +446,162 @@
       <div class="hero-video-overlay"></div>
 
       <!-- Top Navigation -->
-      <nav class="hero-nav">
+      <nav class="hero-nav animate-fade-up">
         <a href="index.html" class="hero-brand">
-          <div class="brand-leaf-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+          <div class="brand-leaf-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+          </div>
           <div class="brand-text">Carbon<span>Lens</span></div>
         </a>
 
         <ul class="hero-nav-menu">
           <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="dashboard.html">Explore</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="simulator.html">What-If Lab</a></li>
           <li><a href="leaderboard.html">Community</a></li>
           <li><a href="#about">About</a></li>
         </ul>
 
         <div style="display: flex; align-items: center; gap: 12px;">
-          <a href="login.html" class="btn btn-secondary btn-sm" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); backdrop-filter: blur(8px);">Sign In</a>
-          <a href="dashboard.html" class="btn-get-app">
-            <span>Get the App</span>
-            <span class="app-check-disc">✓</span>
-          </a>
+          <a href="login.html" class="btn btn-secondary btn-sm">Sign In</a>
+          <a href="dashboard.html" class="btn-get-involved">Get Involved</a>
         </div>
       </nav>
 
       <!-- Main Hero Layout -->
       <div class="hero-main-layout">
-        <!-- Left Column -->
+        <!-- Left Editorial Content -->
         <div class="hero-left-content">
-          <h1 class="hero-big-title">
-            Small actions,
-            <span>big impact.</span>
+          <div class="hero-eyebrow animate-fade-up delay-1">
+            <span>🌿</span> Together for a Greener Planet
+          </div>
+
+          <h1 class="hero-big-title animate-fade-up delay-2">
+            Track Carbon,<br>
+            <span>Save Tomorrow.</span>
           </h1>
-          <p class="hero-desc">
-            CarbonLens helps you build sustainable habits, track your impact and grow a greener tomorrow.
+
+          <p class="hero-desc animate-fade-up delay-3">
+            We unite communities, science-backed emission data, and daily actions to reduce footprints and build a sustainable future for all.
           </p>
 
-          <div class="hero-action-row">
-            <a href="dashboard.html" class="btn-start-journey">
-              <span>Start Your Journey</span>
-              <span class="app-check-disc">ðŸŒ¿</span>
-            </a>
-            <a href="simulator.html" class="btn-watch-video">
-              <span>â–¶ What-If Lab</span>
-            </a>
+          <form class="hero-join-form animate-fade-up delay-4" onsubmit="event.preventDefault(); window.location.href='register.html';">
+            <input type="email" placeholder="Enter your email" aria-label="Email address">
+            <button type="submit" class="btn-join-us">Join Us →</button>
+          </form>
+
+          <div class="hero-social-proof animate-fade-up delay-4">
+            <div class="avatar-stack">
+              <span>AM</span>
+              <span>ER</span>
+              <span>SP</span>
+            </div>
+            <span style="font-size: 13px; color: #55635a; font-weight: 500;">
+              Join <strong>15,000+</strong> people making a difference
+            </span>
           </div>
 
-          <!-- Floating Achievement Badge (Left) -->
-          <div class="hero-achievement-badge-container">
-            <div class="hero-achievement-badge">
-              <div class="achievement-icon-disc">ðŸŒ±</div>
-              <div>
-                <div style="font-size: 13px; font-weight: 700; color: var(--text-main);">New achievement</div>
-                <div style="font-size: 12px; color: var(--text-muted);">You just logged your first eco trip! ðŸŒ¿</div>
-              </div>
+          <!-- 4-Column Stat Cards -->
+          <div class="hero-stats-grid animate-fade-up delay-5">
+            <div class="hero-stat-card">
+              <div class="hero-stat-num">520K+</div>
+              <div class="hero-stat-label">kg CO₂ Tracked</div>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-num">120+</div>
+              <div class="hero-stat-label">Communities</div>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-num">350+</div>
+              <div class="hero-stat-label">Goals Achieved</div>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-num">100%</div>
+              <div class="hero-stat-label">Science-Backed</div>
             </div>
           </div>
+        </div>
 
-          <!-- Floating 3-Metric Banner (Leafy Style) -->
-          <div class="hero-floating-metrics">
-            <div class="floating-metrics-banner">
-              <!-- Metric 1 -->
-              <div class="floating-metric-col">
-                <div class="metric-icon-disc disc-leaf">ðŸƒ</div>
-                <div class="floating-metric-num">12.4k</div>
-                <div class="floating-metric-label">Trees Equivalent</div>
-                <div class="floating-metric-sub">+2.6k this month</div>
-              </div>
+        <!-- Right Floating Cards Over Cinematic Video -->
+        <div class="hero-right-overlay">
+          <a href="simulator.html" class="video-story-pill animate-fade-up delay-3">
+            <span class="video-play-circle">▶</span>
+            <span>Watch Our Story</span>
+          </a>
 
-              <!-- Metric 2 -->
-              <div class="floating-metric-col">
-                <div class="metric-icon-disc disc-water">ðŸ’§</div>
-                <div class="floating-metric-num">8.7k</div>
-                <div class="floating-metric-label">Kg of COâ‚‚ Saved</div>
-                <div class="floating-metric-sub">+1.3k this month</div>
-              </div>
-
-              <!-- Metric 3 -->
-              <div class="floating-metric-col">
-                <div class="metric-icon-disc disc-spark">âš¡</div>
-                <div class="floating-metric-num">3.1k</div>
-                <div class="floating-metric-label">People Inspired</div>
-                <div class="floating-metric-sub">+680 this month</div>
-              </div>
+          <a href="activities.html" class="floating-feature-card float-slow animate-fade-up delay-2">
+            <div class="floating-feature-thumb">🌲</div>
+            <div>
+              <div style="font-size: 14px; font-weight: 700; color: #19241d;">Activity Journal</div>
+              <div style="font-size: 12px; color: #55635a;">Log travel, energy & meals.</div>
             </div>
-          </div>
+          </a>
 
-          <!-- Floating Sparkline Impact Card -->
-          <div class="impact-curve-box">
-            <div class="impact-header-row">
-              <span class="impact-title">Your Impact Over Time</span>
-              <span class="impact-period">This Month</span>
+          <a href="goals.html" class="floating-feature-card float-slow-delayed animate-fade-up delay-3" style="margin-right: 18px;">
+            <div class="floating-feature-thumb">🎯</div>
+            <div>
+              <div style="font-size: 14px; font-weight: 700; color: #19241d;">Carbon Budget</div>
+              <div style="font-size: 12px; color: #55635a;">Stay under monthly targets.</div>
             </div>
-            <div style="position: relative; height: 50px; display: flex; align-items: flex-end;">
-              <!-- SVG Smooth Curve -->
-              <svg viewBox="0 0 200 60" style="width: 100%; height: 100%; overflow: visible;">
-                <path d="M 0 50 Q 50 48, 90 35 T 150 15 T 200 8" fill="none" stroke="#52b788" stroke-width="3" stroke-linecap="round" />
-                <circle cx="150" cy="15" r="4" fill="#2d6a4f" />
-              </svg>
-              <div style="position: absolute; top: -6px; right: 35px; background: #172d21; color: #ffffff; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill);">
-                720 kg
-              </div>
+          </a>
+
+          <a href="achievements.html" class="floating-feature-card float-slow animate-fade-up delay-4">
+            <div class="floating-feature-thumb">🏆</div>
+            <div>
+              <div style="font-size: 14px; font-weight: 700; color: #19241d;">Eco Milestones</div>
+              <div style="font-size: 12px; color: #55635a;">Unlock verified green badges.</div>
             </div>
-          </div>
+          </a>
         </div>
       </div>
-
-      <!-- Press Banner -->
-      <section class="press-section">
-        <span class="press-label">As featured in</span>
-        <div class="press-logos-row">
-          <span class="press-logo" style="font-family: serif; font-size: 22px;">Forbes</span>
-          <span class="press-logo" style="font-weight: 800; letter-spacing: -1px;">stam</span>
-          <span class="press-logo" style="font-family: serif; font-weight: 700;">The Guardian</span>
-          <span class="press-logo" style="font-weight: 800; text-transform: uppercase;">FASTCOMPANY</span>
-          <span class="press-logo" style="font-weight: 700;">Treehugger</span>
-        </div>
-      </section>
     </div>
-
-    <!-- Feature Pillars Section -->
-    <section class="section-container" id="features">
-      <div class="section-header">
-        <div class="section-badge">âœ¨ Core Capabilities</div>
-        <h2 style="font-size: 2rem; margin-bottom: 12px;">Grow Your Sustainable Habits</h2>
-        <p>A closed-loop platform designed for individuals and teams striving for net-zero living.</p>
-      </div>
-
-      <div class="feature-pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-icon-box" style="background: #eaf5ee; color: #2d6a4f;">ðŸ“Š</div>
-          <h3 class="pillar-title">Precision Carbon Accounting</h3>
-          <p class="pillar-desc">Log transportation, home electricity, heating gas, diet, and consumer purchases with snapshot EPA and DEFRA conversion models.</p>
-          <a href="activities.html" class="btn btn-secondary btn-sm" style="align-self: flex-start;">Track Activities â†’</a>
-        </div>
-
-        <div class="pillar-card">
-          <div class="pillar-icon-box" style="background: #fef6ec; color: #e76f51;">ðŸŽ¯</div>
-          <h3 class="pillar-title">Monthly Carbon Budgets</h3>
-          <p class="pillar-desc">Set personalized monthly carbon allowances with non-shaming budget pacing and early warning indicators.</p>
-          <a href="goals.html" class="btn btn-secondary btn-sm" style="align-self: flex-start;">Set Goals â†’</a>
-        </div>
-
-        <div class="pillar-card">
-          <div class="pillar-icon-box" style="background: #e8f2fa; color: #3d7ab8;">ðŸ§ª</div>
-          <h3 class="pillar-title">"What-If" Scenario Simulator</h3>
-          <p class="pillar-desc">Simulate the exact environmental savings of cutting solo driving, adopting meatless days, or lowering thermostat setpoints.</p>
-          <a href="simulator.html" class="btn btn-secondary btn-sm" style="align-self: flex-start;">Run Simulations â†’</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="landing-footer" id="about">
-      <div class="footer-content-grid">
-        <div>
-          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
-            <div class="brand-leaf-icon" style="background: rgba(255,255,255,0.15);"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
-            <div class="brand-text" style="color: #ffffff;">Carbon<span style="color: #6ee7b7;">Lens</span></div>
-          </div>
-          <p style="font-size: 14px; color: #a4c0af; max-width: 340px; line-height: 1.6;">
-            Empowering individuals to understand their environmental impact and build lasting sustainability habits.
-          </p>
-        </div>
-        <div class="footer-col">
-          <h4>Platform</h4>
-          <ul>
-            <li><a href="dashboard.html">Analytics Dashboard</a></li>
-            <li><a href="activities.html">Activity Journal</a></li>
-            <li><a href="goals.html">Carbon Goals</a></li>
-            <li><a href="simulator.html">What-If Lab</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Community</h4>
-          <ul>
-            <li><a href="leaderboard.html">Community Leaderboard</a></li>
-            <li><a href="achievements.html">Milestones & Badges</a></li>
-            <li><a href="/docs" target="_blank">Swagger API Docs</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Account</h4>
-          <ul>
-            <li><a href="login.html">Sign In</a></li>
-            <li><a href="register.html">Get Started Free</a></li>
-            <li><a href="profile.html">Data Sovereignty</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div style="padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: space-between; font-size: 13px; color: #7d9e8a; flex-wrap: wrap; gap: 12px;">
-        <div>Â© 2026 CarbonLens Technologies. Built with Python & FastAPI.</div>
-        <div>Calculations are verified estimates based on EPA, DEFRA, and IPCC emission conversion standards.</div>
-      </div>
-    </footer>
   </div>
 
+  <!-- Feature Pillars Section (Scroll Reveal) -->
+  <section id="about" class="section-container">
+    <div class="section-header reveal">
+      <div class="section-badge">✨ Core Capabilities</div>
+      <h2 style="font-size: 2.25rem; font-weight: 800; color: #19241d; margin-bottom: 12px;">Track. Understand. Reduce.</h2>
+      <p style="font-size: 15.5px; color: #55635a;">Everything you need to quantify your footprint using EPA & DEFRA conversion models.</p>
+    </div>
+
+    <div class="feature-pillars-grid">
+      <div class="card reveal">
+        <div class="metric-icon-box icon-green" style="margin-bottom: 18px;">📊</div>
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 8px;">Verified Carbon Engine</h3>
+        <p style="font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px;">Automatically compute CO₂e for commutes, flights, electricity, and diet with transparent factor sources.</p>
+        <a href="activities.html" class="btn btn-secondary btn-sm">Track Activities →</a>
+      </div>
+
+      <div class="card reveal">
+        <div class="metric-icon-box icon-blue" style="margin-bottom: 18px;">🎯</div>
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 8px;">Monthly Carbon Budget</h3>
+        <p style="font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px;">Set a monthly emissions ceiling, monitor daily burn rates, and earn achievement badges for staying on track.</p>
+        <a href="goals.html" class="btn btn-secondary btn-sm">Set Goals →</a>
+      </div>
+
+      <div class="card reveal">
+        <div class="metric-icon-box icon-purple" style="margin-bottom: 18px;">🧪</div>
+        <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 8px;">"What If?" Simulator</h3>
+        <p style="font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px;">Model lifestyle adjustments like switching to transit or plant-based meals to project annual savings.</p>
+        <a href="simulator.html" class="btn btn-secondary btn-sm">Run Simulations →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="margin-top: 80px; background: #19241d; color: #a4b8ab; padding: 40px 24px; text-align: center;">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <div class="brand-leaf-icon" style="background: rgba(255,255,255,0.12); color: #d9f94b;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        </div>
+        <span style="font-family: var(--font-display); font-weight: 800; color: #ffffff; font-size: 18px;">Carbon<span style="color: #d9f94b;">Lens</span></span>
+      </div>
+      <div style="font-size: 13px;">© 2026 CarbonLens Technologies. Built with Python & FastAPI.</div>
+    </div>
+  </footer>
+
+  <script src="js/api.js?v=2.2"></script>
 </body>
 </html>
-
-
-
