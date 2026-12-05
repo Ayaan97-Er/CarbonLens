@@ -5,55 +5,55 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  /* Soft Earth-Tone Palette */
-  --bg-body: #f7f9f4;
-  --bg-surface: #ffffff;
-  --bg-surface-subtle: #f0f4eb;
-  --bg-surface-warm: #fcfdfa;
-  --bg-sidebar: #172d21;
-  --bg-sidebar-hover: #223f2f;
-  --bg-card: #ffffff;
+  /* Dark Editorial Sustainability Palette */
+  --bg-body: #0f1310;
+  --bg-surface: #171d19;
+  --bg-surface-subtle: #1e2620;
+  --bg-surface-warm: #1a211c;
+  --bg-sidebar: #131815;
+  --bg-sidebar-hover: rgba(110, 231, 183, 0.1);
+  --bg-card: #171d19;
   
   /* Primary Nature Greens */
-  --primary: #2d6a4f;
-  --primary-hover: #1b4332;
-  --primary-light: #eaf5ee;
-  --primary-lighter: #f2f9f4;
-  --primary-dark: #0f241a;
-  --primary-leaf: #52b788;
-  --primary-gradient: linear-gradient(135deg, #40916c 0%, #2d6a4f 100%);
-  --primary-pill: #1f3d2d;
+  --primary: #52b788;
+  --primary-hover: #6ee7b7;
+  --primary-light: rgba(110, 231, 183, 0.14);
+  --primary-lighter: rgba(110, 231, 183, 0.08);
+  --primary-dark: #0b0f0c;
+  --primary-leaf: #6ee7b7;
+  --primary-gradient: linear-gradient(135deg, #2d6a4f 0%, #1b4332 100%);
+  --primary-pill: #d9f94b;
   
   /* Earthy & Natural Accents */
-  --accent-blue: #3d7ab8;
-  --accent-blue-light: #e8f2fa;
-  --accent-water: #4895ef;
-  --accent-amber: #e76f51;
-  --accent-amber-light: #fef0ec;
-  --accent-gold: #f4a261;
-  --accent-gold-light: #fef6ec;
-  --accent-sage: #74c69d;
-  --accent-sage-light: #e3f5eb;
-  --accent-rose: #d64045;
-  --accent-rose-light: #fae8e8;
+  --accent-blue: #60a5fa;
+  --accent-blue-light: rgba(96, 165, 250, 0.14);
+  --accent-water: #60a5fa;
+  --accent-amber: #fb923c;
+  --accent-amber-light: rgba(251, 146, 60, 0.14);
+  --accent-gold: #facc15;
+  --accent-gold-light: rgba(250, 204, 21, 0.14);
+  --accent-sage: #6ee7b7;
+  --accent-sage-light: rgba(110, 231, 183, 0.14);
+  --accent-rose: #f87171;
+  --accent-rose-light: rgba(248, 113, 113, 0.14);
 
   /* Typography Colors */
-  --text-main: #192a20;
-  --text-body: #324338;
-  --text-muted: #5e7264;
-  --text-light: #8e9f93;
+  --text-main: #f5f7f5;
+  --text-body: #d3dcd5;
+  --text-muted: #9aa69d;
+  --text-light: #6e7b72;
   --text-on-dark: #fbfdfc;
   
   /* Soft Borders */
-  --border-color: #e4ece0;
-  --border-subtle: #edf2e9;
-  --border-focus: #52b788;
+  --border-color: rgba(255, 255, 255, 0.09);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-focus: #6ee7b7;
   
   /* Soft Layered Shadows */
-  --shadow-sm: 0 2px 6px rgba(27, 67, 50, 0.04);
-  --shadow-md: 0 8px 20px -4px rgba(27, 67, 50, 0.06), 0 2px 8px rgba(0, 0, 0, 0.02);
-  --shadow-lg: 0 16px 32px -8px rgba(27, 67, 50, 0.08), 0 4px 12px rgba(0, 0, 0, 0.03);
-  --shadow-floating: 0 24px 48px -12px rgba(23, 50, 36, 0.10), 0 8px 20px -4px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 10px 24px -4px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 18px 36px -8px rgba(0, 0, 0, 0.45);
+  --shadow-floating: 0 24px 48px -12px rgba(0, 0, 0, 0.55);
   
   /* Radii */
   --radius-sm: 10px;
@@ -383,7 +383,7 @@ a:hover {
 
 /* Floating Metrics Banner (Leafy Style) */
 .floating-metrics-banner {
-  background-color: #ffffff;
+  background-color: var(--bg-surface);
   border-radius: var(--radius-xl);
   padding: 24px 32px;
   box-shadow: var(--shadow-floating);
@@ -451,7 +451,7 @@ a:hover {
 
 /* Floating Achievement Pill (Left Badge) */
 .floating-achievement-pill {
-  background: #ffffff;
+  background: var(--bg-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-pill);
   padding: 12px 20px 12px 14px;
@@ -479,7 +479,7 @@ a:hover {
 
 /* Floating Impact Sparkline Card */
 .floating-impact-card {
-  background: #ffffff;
+  background: var(--bg-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
   padding: 16px 20px;
@@ -591,7 +591,7 @@ a:hover {
   font-size: 14.5px;
   font-family: inherit;
   color: var(--text-main);
-  background-color: #ffffff;
+  background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
   outline: none;
@@ -696,7 +696,7 @@ a:hover {
 }
 
 .modal {
-  background-color: #ffffff;
+  background-color: var(--bg-surface);
   border-radius: var(--radius-xl);
   width: 100%;
   max-width: 560px;
@@ -761,7 +761,7 @@ a:hover {
 }
 
 .toast {
-  background-color: #ffffff;
+  background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-pill);
   padding: 14px 22px;
