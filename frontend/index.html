@@ -223,14 +223,16 @@
     }
 
     .hero-preview-thumb {
-      height: 108px;
+      height: 118px;
       border-radius: 12px;
-      background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);
+      background: linear-gradient(180deg, rgba(15, 25, 18, 0.15) 0%, rgba(15, 25, 18, 0.65) 100%),
+                  url('assets/hero-analytics.jpg') center/cover no-repeat;
       display: flex;
       align-items: center;
       justify-content: center;
       margin-bottom: 12px;
       color: var(--accent-mint);
+      border: 1px solid rgba(255, 255, 255, 0.12);
     }
 
     .hero-right-copy {
@@ -288,13 +290,14 @@
     .showcase-visual {
       height: 220px;
       border-radius: 14px;
-      background: linear-gradient(145deg, #1d3527 0%, #0f1c14 100%);
+      background: linear-gradient(180deg, rgba(15, 25, 18, 0.25) 0%, rgba(15, 25, 18, 0.82) 100%),
+                  url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       margin-bottom: 18px;
-      border: 1px solid rgba(110, 231, 183, 0.12);
+      border: 1px solid rgba(110, 231, 183, 0.18);
     }
 
     /* Split Section (Protecting Nature) */
@@ -312,12 +315,13 @@
     .split-visual-box {
       min-height: 400px;
       border-radius: 18px;
-      background: linear-gradient(160deg, #1a3324 0%, #0e1711 100%);
+      background: linear-gradient(180deg, rgba(14, 23, 17, 0.3) 0%, rgba(14, 23, 17, 0.88) 100%),
+                  url('https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;
       padding: 28px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      border: 1px solid rgba(110, 231, 183, 0.14);
+      border: 1px solid rgba(110, 231, 183, 0.18);
     }
 
     .mini-features-grid {
@@ -357,7 +361,8 @@
       border-radius: 24px;
       overflow: hidden;
       min-height: 440px;
-      background: linear-gradient(135deg, #13261b 0%, #0b120d 100%);
+      background: linear-gradient(180deg, rgba(11, 18, 13, 0.55) 0%, rgba(11, 18, 13, 0.78) 100%),
+                  url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
       border: 1px solid var(--dark-border);
       display: flex;
       flex-direction: column;
@@ -682,17 +687,17 @@
         <p>Log daily commutes, flights, household electricity, and meals with instant kg CO₂e calculations and searchable history.</p>
         <a href="activities.html" class="btn-pill-outline">Open Journal →</a>
       </div>
-      <div class="zigzag-visual-card reveal">
-        <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="1.6"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
-        <div style="margin-top: 14px; font-weight: 700; font-size: 15px;">Zero-Emission Recognition</div>
-        <div style="font-size: 13px; color: var(--text-muted-dark); margin-top: 4px;">Walking & cycling logs earn streak milestones.</div>
+      <div class="zigzag-visual-card reveal" style="background: linear-gradient(180deg, rgba(16,25,19,0.35) 0%, rgba(16,25,19,0.88) 100%), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="1.8"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
+        <div style="margin-top: 14px; font-weight: 700; font-size: 16px;">Zero-Emission Recognition</div>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.82); margin-top: 4px;">Walking & cycling logs earn streak milestones.</div>
       </div>
 
       <!-- Row 2 -->
-      <div class="zigzag-visual-card reveal">
-        <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#d9f94b" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-        <div style="margin-top: 14px; font-weight: 700; font-size: 15px;">Dynamic Budget Alerts</div>
-        <div style="font-size: 13px; color: var(--text-muted-dark); margin-top: 4px;">Edit, track, or manage monthly ceilings anytime.</div>
+      <div class="zigzag-visual-card reveal" style="background: linear-gradient(180deg, rgba(16,25,19,0.35) 0%, rgba(16,25,19,0.88) 100%), url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d9f94b" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+        <div style="margin-top: 14px; font-weight: 700; font-size: 16px;">Dynamic Budget Alerts</div>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.82); margin-top: 4px;">Edit, track, or manage monthly ceilings anytime.</div>
       </div>
       <div class="zigzag-text-card reveal">
         <h3>Monthly Carbon Budget</h3>
@@ -706,10 +711,10 @@
         <p>Compare your Sustainability Score anonymously with peers and celebrate milestones together without exposing private data.</p>
         <a href="leaderboard.html" class="btn-pill-outline">View Leaderboard →</a>
       </div>
-      <div class="zigzag-visual-card reveal">
-        <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-        <div style="margin-top: 14px; font-weight: 700; font-size: 15px;">Privacy-First Benchmarking</div>
-        <div style="font-size: 13px; color: var(--text-muted-dark); margin-top: 4px;">Ranked by score & percentage reduction.</div>
+      <div class="zigzag-visual-card reveal" style="background: linear-gradient(180deg, rgba(16,25,19,0.35) 0%, rgba(16,25,19,0.88) 100%), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        <div style="margin-top: 14px; font-weight: 700; font-size: 16px;">Privacy-First Benchmarking</div>
+        <div style="font-size: 13px; color: rgba(255,255,255,0.82); margin-top: 4px;">Ranked by score & percentage reduction.</div>
       </div>
     </div>
   </section>
